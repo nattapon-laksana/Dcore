@@ -42,3 +42,4 @@ next-env.d.ts
 .steering
 
 app/api/seed-admin
+app/api/seed-admin/route.ts
